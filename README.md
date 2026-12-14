@@ -11,8 +11,8 @@ Hi — this is where I publish the small tools I build for myself or follow alon
 
 ### 📦 More projects
 
-* **[Zapret-Spotify-IPFinder](https://github.com/kroniksdwdwd/zapret-spotify-ipfinder)** — a batch script that finds working IPs for Spotify and updates the hosts file. Written with AI.
 * **[Rustify-Reworked](https://github.com/kroniksdwdwd/Rustify-Reworked)** — a fork of the Rustify project, reworked to fit my own setup.
+* **[Zapret-Spotify-IPFinder](https://github.com/kroniksdwdwd/zapret-spotify-ipfinder)** — a batch script that finds working IPs for Spotify and updates the hosts file. Written with AI. (only for Russian people)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kroniksdwdwd/kroniksdwdwd/output/github-snake-dark.svg">
