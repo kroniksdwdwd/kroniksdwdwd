@@ -15,7 +15,7 @@ Hi — this is where I publish the small tools I build for myself or follow alon
 * **[Zapret-Spotify-IPFinder](https://github.com/mreclick/zapret-spotify-ipfinder)** — a batch script that finds working IPs for Spotify and updates the hosts file. Written with AI. (only for Russian people)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kmreclick/mreclick/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake.svg">
   <img alt="github-snake" src="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake.svg">
 </picture>
