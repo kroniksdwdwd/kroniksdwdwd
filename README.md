@@ -1,19 +1,19 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/intro-dark.svg?v=4">
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/intro-mobile-dark.svg?v=4">
-    <source media="(max-width: 600px)" srcset="./assets/profile/intro-mobile.svg?v=4">
-    <img src="./assets/profile/intro.svg?v=4" width="800" alt="mreclick - developer. Vladivostok, Russia, UTC+10." />
+    <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/intro-dark.svg?v=5">
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/intro-mobile-dark.svg?v=5">
+    <source media="(max-width: 600px)" srcset="./assets/profile/intro-mobile.svg?v=5">
+    <img src="./assets/profile/intro.svg?v=5" width="800" alt="mreclick - developer. Vladivostok, Russia, UTC+10." />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://discord.com/users/1221764017702440969">
     <picture>
-      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/contact-dark.svg?v=4">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/contact-mobile-dark.svg?v=4">
-      <source media="(max-width: 600px)" srcset="./assets/profile/contact-mobile.svg?v=4">
-      <img src="./assets/profile/contact.svg?v=4" width="800" alt="Discord: @mreclick" />
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/contact-dark.svg?v=5">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/contact-mobile-dark.svg?v=5">
+      <source media="(max-width: 600px)" srcset="./assets/profile/contact-mobile.svg?v=5">
+      <img src="./assets/profile/contact.svg?v=5" width="800" alt="Discord: @mreclick" />
     </picture>
   </a>
 </p>
@@ -21,10 +21,10 @@
 <p align="center">
   <a href="https://github.com/mreclick/ScreenGlass">
     <picture>
-      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/project-dark.svg?v=4">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/project-mobile-dark.svg?v=4">
-      <source media="(max-width: 600px)" srcset="./assets/profile/project-mobile.svg?v=4">
-      <img src="./assets/profile/project.svg?v=4" width="800" alt="ScreenGlass - press Alt + Q, select a region and read it in your language. OCR runs locally; only the recognised text is sent for translation. Native app for Windows, macOS and Linux." />
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/project-dark.svg?v=5">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/project-mobile-dark.svg?v=5">
+      <source media="(max-width: 600px)" srcset="./assets/profile/project-mobile.svg?v=5">
+      <img src="./assets/profile/project.svg?v=5" width="800" alt="ScreenGlass - press Alt + Q, select a region and read it in your language. OCR runs locally; only the recognised text is sent for translation. Native app for Windows, macOS and Linux." />
     </picture>
   </a>
 </p>
@@ -32,15 +32,15 @@
 <p align="center">
   <a href="https://github.com/mreclick/ScreenGlass/releases/latest">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-download-dark.svg?v=4">
-      <img src="./assets/profile/btn-download.svg?v=4" width="186" height="44" alt="Download ScreenGlass" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-download-dark.svg?v=5">
+      <img src="./assets/profile/btn-download.svg?v=5" width="186" height="44" alt="Download ScreenGlass" />
     </picture>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/mreclick/ScreenGlass">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-dark.svg?v=4">
-      <img src="./assets/profile/btn-source.svg?v=4" width="176" height="44" alt="View the ScreenGlass source on GitHub" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-dark.svg?v=5">
+      <img src="./assets/profile/btn-source.svg?v=5" width="176" height="44" alt="View the ScreenGlass source on GitHub" />
     </picture>
   </a>
 </p>
