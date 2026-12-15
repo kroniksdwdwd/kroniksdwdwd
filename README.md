@@ -1,5 +1,7 @@
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/intro-dark.svg">
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/intro-mobile-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/profile/intro-mobile.svg">
     <img src="./assets/profile/intro.svg" width="800" alt="mreclick - developer. Vladivostok, Russia, UTC+10." />
   </picture>
@@ -17,6 +19,8 @@
 <p align="center">
   <a href="https://github.com/mreclick/ScreenGlass">
     <picture>
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/project-dark.svg">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/project-mobile-dark.svg">
       <source media="(max-width: 600px)" srcset="./assets/profile/project-mobile.svg">
       <img src="./assets/profile/project.svg" width="800" alt="ScreenGlass - press Alt + Q, select a region and read it in your language. OCR runs locally; only the recognised text is sent for translation. Native app for Windows, macOS and Linux." />
     </picture>
@@ -26,7 +30,12 @@
 <p align="center">
   <a href="https://github.com/mreclick/ScreenGlass/releases/latest"><img src="./assets/profile/btn-download.svg" width="186" height="44" alt="Download ScreenGlass" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/mreclick/ScreenGlass"><img src="./assets/profile/btn-source.svg" width="176" height="44" alt="View the ScreenGlass source on GitHub" /></a>
+  <a href="https://github.com/mreclick/ScreenGlass">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-dark.svg">
+      <img src="./assets/profile/btn-source.svg" width="176" height="44" alt="View the ScreenGlass source on GitHub" />
+    </picture>
+  </a>
 </p>
 
 ### More projects

@@ -2,7 +2,7 @@
   <defs>
     <clipPath id="intro-card"><rect width="100%" height="100%" rx="22"/></clipPath>
     <linearGradient id="intro-wash" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3B7DED" stop-opacity="0.10"/>
+      <stop offset="0" stop-color="#3B7DED" stop-opacity="0.1"/>
       <stop offset="0.55" stop-color="#3B7DED" stop-opacity="0.03"/>
       <stop offset="1" stop-color="#3B7DED" stop-opacity="0"/>
     </linearGradient>
@@ -15,7 +15,7 @@
     <rect width="420" height="316" fill="url(#intro-grid)"/>
     <rect width="420" height="316" fill="url(#intro-wash)"/>
   </g>
-  <g stroke="#3B7DED" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round" fill="none">
+  <g stroke="#3B7DED" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round" fill="none">
     <path d="M14 26V14H26"/>
     <path d="M394 14H406V26"/>
     <path d="M406 290V302H394"/>
