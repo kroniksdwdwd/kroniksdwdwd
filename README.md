@@ -50,8 +50,10 @@
 - **[Rustify-Reworked](https://github.com/mreclick/Rustify-Reworked)** — a fork of the Rustify project, reworked to fit my own setup.
 - **[Zapret-Spotify-IPFinder](https://github.com/mreclick/zapret-spotify-ipfinder)** — a batch script that finds working IPs for Spotify and updates the hosts file. Written with AI. (only for Russian people)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake.svg">
-  <img alt="github-snake" src="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake.svg">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake.svg?v=2">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/mreclick/mreclick/output/github-snake.svg?v=2">
+  </picture>
+</p>

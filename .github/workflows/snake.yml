@@ -2,21 +2,21 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # Запуск каждый день в полночь UTC
-  workflow_dispatch:        # Позволяет запустить вручную для проверки
+    - cron: "0 0 * * *" # every day at 00:00 UTC
+  workflow_dispatch:
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     permissions:
-      contents: write       # Критически важно: право на запись файлов
+      contents: write # allow the job to push the output branch
     steps:
-      - name: Generate Snake SVG
+      - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg&color_snake=%234493f8
+            dist/github-snake.svg?color_snake=%234493f8
             dist/github-snake-dark.svg?palette=github-dark&color_snake=%234493f8
 
       - name: Push to output branch
