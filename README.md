@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/profile/intro-mobile.svg">
-    <img src="./assets/profile/intro.svg" width="800" alt="mreclick - screenshots, OCR and small native tools built with Rust and Tauri. Vladivostok, Russia, UTC+10." />
+    <img src="./assets/profile/intro.svg" width="800" alt="mreclick - developer. Vladivostok, Russia, UTC+10." />
   </picture>
 </p>
 
@@ -10,6 +10,21 @@
     <source media="(max-width: 600px)" srcset="./assets/profile/contact-mobile.svg">
     <img src="./assets/profile/contact.svg" width="800" alt="Discord: @mreclick" />
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mreclick/ScreenGlass">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/profile/project-mobile.svg">
+      <img src="./assets/profile/project.svg" width="800" alt="ScreenGlass - press Alt + Q, select a region and read it in your language. OCR runs locally; only the recognised text is sent for translation. Native app for Windows, macOS and Linux." />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mreclick/ScreenGlass/releases/latest"><img src="./assets/profile/btn-download.svg" width="186" height="44" alt="Download ScreenGlass" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/mreclick/ScreenGlass"><img src="./assets/profile/btn-source.svg" width="176" height="44" alt="View the ScreenGlass source on GitHub" /></a>
 </p>
 
 ### More projects
