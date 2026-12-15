@@ -6,10 +6,12 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile/contact-mobile.svg">
-    <img src="./assets/profile/contact.svg" width="800" alt="Discord: @mreclick" />
-  </picture>
+  <a href="https://discord.com/users/1221764017702440969">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/profile/contact-mobile.svg">
+      <img src="./assets/profile/contact.svg" width="800" alt="Discord: @mreclick" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
