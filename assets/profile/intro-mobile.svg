@@ -10,8 +10,7 @@
       <path d="M26 0H0V26" fill="none" stroke="#3B7DED" stroke-opacity="0.055" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="420" height="316" rx="22" fill="#FFFFFF" stroke="#DCE9FB" stroke-width="1.5"/>
-  <g clip-path="url(#intro-card)">
+  <rect width="420" height="316" rx="22" fill="#FFFFFF" stroke="#DCE9FB" stroke-width="1.5"/><g clip-path="url(#intro-card)">
     <rect width="420" height="316" fill="url(#intro-grid)"/>
     <rect width="420" height="316" fill="url(#intro-wash)"/>
   </g>

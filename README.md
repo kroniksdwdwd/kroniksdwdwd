@@ -10,6 +10,8 @@
 <p align="center">
   <a href="https://discord.com/users/1221764017702440969">
     <picture>
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/contact-dark.svg">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/contact-mobile-dark.svg">
       <source media="(max-width: 600px)" srcset="./assets/profile/contact-mobile.svg">
       <img src="./assets/profile/contact.svg" width="800" alt="Discord: @mreclick" />
     </picture>
@@ -28,7 +30,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mreclick/ScreenGlass/releases/latest"><img src="./assets/profile/btn-download.svg" width="186" height="44" alt="Download ScreenGlass" /></a>
+  <a href="https://github.com/mreclick/ScreenGlass/releases/latest">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-download-dark.svg">
+      <img src="./assets/profile/btn-download.svg" width="186" height="44" alt="Download ScreenGlass" />
+    </picture>
+  </a>
   &nbsp;&nbsp;
   <a href="https://github.com/mreclick/ScreenGlass">
     <picture>
