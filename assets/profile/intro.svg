@@ -33,17 +33,6 @@
   <text x="148" y="96" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#0B1B33">mreclick</text>
   <text x="148" y="134" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.2" fill="#5C718F">Developer</text>
 
-  <g opacity="0.7">
-    <rect x="586" y="62" width="150" height="86" fill="none" stroke="#3B7DED" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5"/>
-    <g fill="#FFFFFF" stroke="#3B7DED" stroke-width="2">
-      <rect x="581" y="57" width="9" height="9" rx="2"/>
-      <rect x="732" y="57" width="9" height="9" rx="2"/>
-      <rect x="581" y="144" width="9" height="9" rx="2"/>
-      <rect x="732" y="144" width="9" height="9" rx="2"/>
-    </g>
-    <text x="661" y="111" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'Courier New', monospace" font-size="10.5" letter-spacing="2.5" fill="#3B7DED" fill-opacity="0.85">ALT + Q</text>
-  </g>
-
   <line x1="148" y1="172" x2="752" y2="172" stroke="#DCE9FB" stroke-width="1.5"/>
   <text x="148" y="204" text-anchor="start" font-family="Consolas, 'SFMono-Regular', 'Courier New', monospace" font-size="12.5" letter-spacing="0.4" fill="#5C718F">Vladivostok, Russia &#183; RU + EN</text>
   <text x="752" y="204" text-anchor="end" font-family="Consolas, 'SFMono-Regular', 'Courier New', monospace" font-size="12.5" letter-spacing="0.4" fill="#5C718F">UTC+10</text>
