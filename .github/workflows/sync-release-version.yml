@@ -1,0 +1,58 @@
+name: Sync ScreenGlass version
+
+# Keeps the project cards on the profile pointing at the newest published
+# ScreenGlass release, so nobody has to edit the version by hand again.
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # every day at 04:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read the latest ScreenGlass release
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=$(gh api repos/mreclick/ScreenGlass/releases/latest --jq .tag_name)
+          if [ -z "$tag" ] || [ "$tag" = "null" ]; then
+            echo "No published ScreenGlass release yet."
+            exit 0
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
+
+      - name: Update the version labels
+        if: steps.latest.outputs.version != ''
+        run: |
+          set -euo pipefail
+          v="${{ steps.latest.outputs.version }}"
+          # Desktop cards use "v0.1.8", mobile cards use "V0.1.8".
+          sed -i -E "s/>[vV][0-9]+\.[0-9]+\.[0-9]+</>v${v}</" \
+            assets/profile/project.svg assets/profile/project-dark.svg
+          sed -i -E "s/>[vV][0-9]+\.[0-9]+\.[0-9]+</>V${v}</" \
+            assets/profile/project-mobile.svg assets/profile/project-mobile-dark.svg
+          # Cache-bust only the profile cards; the snake keeps its own query.
+          sed -i -E "s#(assets/profile/[A-Za-z0-9._-]+\.svg)\?v=[0-9.]+#\1?v=${v}#g" README.md
+
+      - name: Commit when the version changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            echo "Profile already shows the latest release."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile README.md
+          git commit -m "chore: sync ScreenGlass version to ${{ steps.latest.outputs.tag }}"
+          git push
