@@ -37,6 +37,13 @@
     </picture>
   </a>
   &nbsp;&nbsp;
+  <a href="https://mreclick.github.io/ScreenGlass/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-site-dark.svg?v=0.1.9">
+      <img src="./assets/profile/btn-site.svg?v=0.1.9" width="166" height="44" alt="Open the ScreenGlass website" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/mreclick/ScreenGlass">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-dark.svg?v=0.1.9">
